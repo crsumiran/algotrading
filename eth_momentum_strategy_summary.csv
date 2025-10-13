@@ -1,0 +1,3 @@
+Strategy,net_profit_usd,num_trades,win_rate
+Dual EMA (20/50 w/200 filter),0,0,0
+Price > EMA50 + 0.5%,0,0,0
